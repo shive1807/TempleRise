@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/shivambhati/Documents/GitHub/TempleRise/build/cmake_install.cmake",
+		"/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-build/cmake_install.cmake",
+		"/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-build/src/cmake_install.cmake",
+		"/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-build/docs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

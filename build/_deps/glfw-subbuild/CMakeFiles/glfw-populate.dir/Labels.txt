@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate.rule
+/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete.rule
+/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build.rule
+/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure.rule
+/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download.rule
+/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install.rule
+/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir.rule
+/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch.rule
+/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test.rule
+/Users/shivambhati/Documents/GitHub/TempleRise/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update.rule
